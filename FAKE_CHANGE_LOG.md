@@ -1,3 +1,4 @@
 2022-04-21 14:55:41 +0000 - Fixed issue with memory
 2022-04-24 13:42:13 +0000 - Added support for web sockets
 2022-04-24 11:37:49 +0000 - Implemented role-based access control
+2022-04-29 19:32:43 +0000 - Implemented backup and restore functionality
