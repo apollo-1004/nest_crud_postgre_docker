@@ -4,3 +4,4 @@
 2022-04-29 19:32:43 +0000 - Implemented backup and restore functionality
 2022-04-30 16:28:12 +0000 - Implemented search functionality
 2022-04-30 10:55:03 +0000 - Fixed issue with infinite loop in algorithm
+2022-04-30 18:39:51 +0000 - Fixed issue with file downloads
