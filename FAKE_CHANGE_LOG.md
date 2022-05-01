@@ -7,3 +7,4 @@
 2022-04-30 18:39:51 +0000 - Fixed issue with file downloads
 2022-05-01 11:40:28 +0000 - Fixed issue with file downloads
 2022-05-01 14:02:16 +0000 - Fixed issue with CSRF protection
+2022-05-01 08:30:51 +0000 - Implemented caching for improved performance
