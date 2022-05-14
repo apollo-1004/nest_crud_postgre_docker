@@ -20,3 +20,4 @@
 2022-05-12 16:27:10 +0000 - Updated configuration settings
 2022-05-12 11:37:24 +0000 - Updated error messages for clarity
 2022-05-12 14:56:12 +0000 - Added support for Docker deployment
+2022-05-14 14:57:26 +0000 - Resolved compatibility issues with Python 3.9
