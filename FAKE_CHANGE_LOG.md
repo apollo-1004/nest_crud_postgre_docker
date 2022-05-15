@@ -25,3 +25,4 @@
 2022-05-15 15:49:57 +0000 - Fixed issue with file downloads
 2022-05-15 11:39:20 +0000 - Fixed security vulnerability
 2022-05-15 17:41:25 +0000 - Fixed broken integration tests
+2022-05-15 13:22:03 +0000 - Refactored database queries
