@@ -22,3 +22,4 @@
 2022-05-12 14:56:12 +0000 - Added support for Docker deployment
 2022-05-14 14:57:26 +0000 - Resolved compatibility issues with Python 3.9
 2022-05-14 16:43:54 +0000 - Fixed issue with memory
+2022-05-15 15:49:57 +0000 - Fixed issue with file downloads
