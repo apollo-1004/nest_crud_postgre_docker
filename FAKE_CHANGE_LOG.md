@@ -23,3 +23,4 @@
 2022-05-14 14:57:26 +0000 - Resolved compatibility issues with Python 3.9
 2022-05-14 16:43:54 +0000 - Fixed issue with memory
 2022-05-15 15:49:57 +0000 - Fixed issue with file downloads
+2022-05-15 11:39:20 +0000 - Fixed security vulnerability
