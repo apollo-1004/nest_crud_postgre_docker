@@ -28,3 +28,4 @@
 2022-05-15 13:22:03 +0000 - Refactored database queries
 2022-05-16 10:23:55 +0000 - Fixed broken links in documentation
 2022-05-18 18:22:25 +0000 - Added support for dark mode
+2022-05-18 14:00:52 +0000 - Resolved compatibility issues with Python 3.9
