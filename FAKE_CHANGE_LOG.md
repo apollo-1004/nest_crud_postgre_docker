@@ -27,3 +27,4 @@
 2022-05-15 17:41:25 +0000 - Fixed broken integration tests
 2022-05-15 13:22:03 +0000 - Refactored database queries
 2022-05-16 10:23:55 +0000 - Fixed broken links in documentation
+2022-05-18 18:22:25 +0000 - Added support for dark mode
