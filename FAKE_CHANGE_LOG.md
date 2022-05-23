@@ -31,3 +31,4 @@
 2022-05-18 14:00:52 +0000 - Resolved compatibility issues with Python 3.9
 2022-05-18 11:13:31 +0000 - Added support for error reporting
 2022-05-20 15:59:57 +0000 - Fixed bug in user session management
+2022-05-23 12:27:25 +0000 - Fixed security vulnerability
