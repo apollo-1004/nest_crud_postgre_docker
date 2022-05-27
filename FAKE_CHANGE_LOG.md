@@ -33,3 +33,4 @@
 2022-05-20 15:59:57 +0000 - Fixed bug in user session management
 2022-05-23 12:27:25 +0000 - Fixed security vulnerability
 2022-05-23 10:27:34 +0000 - Added support for internationalization
+2022-05-27 20:16:17 +0000 - Fixed bug in user session management
