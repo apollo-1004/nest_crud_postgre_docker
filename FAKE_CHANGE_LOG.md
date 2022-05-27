@@ -35,3 +35,4 @@
 2022-05-23 10:27:34 +0000 - Added support for internationalization
 2022-05-27 20:16:17 +0000 - Fixed bug in user session management
 2022-05-27 12:03:56 +0000 - Fixed issue with file permissions
+2022-05-27 17:37:02 +0000 - Added support for geolocation
