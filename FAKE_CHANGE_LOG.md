@@ -37,3 +37,4 @@
 2022-05-27 12:03:56 +0000 - Fixed issue with file permissions
 2022-05-27 17:37:02 +0000 - Added support for geolocation
 2022-05-29 20:25:18 +0000 - Added support for OAuth authentication
+2022-05-30 20:57:59 +0000 - Added support for internationalization
