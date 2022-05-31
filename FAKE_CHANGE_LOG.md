@@ -41,3 +41,4 @@
 2022-05-30 17:13:42 +0000 - Added logging for debugging purposes
 2022-05-30 17:37:32 +0000 - Added support for internationalization
 2022-05-31 16:57:17 +0000 - Fixed broken links in documentation
+2022-05-31 14:48:31 +0000 - Added support for OAuth authentication
