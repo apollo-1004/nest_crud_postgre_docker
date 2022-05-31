@@ -40,3 +40,4 @@
 2022-05-30 20:57:59 +0000 - Added support for internationalization
 2022-05-30 17:13:42 +0000 - Added logging for debugging purposes
 2022-05-30 17:37:32 +0000 - Added support for internationalization
+2022-05-31 16:57:17 +0000 - Fixed broken links in documentation
