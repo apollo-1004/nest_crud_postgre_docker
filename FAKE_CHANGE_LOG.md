@@ -43,3 +43,4 @@
 2022-05-31 16:57:17 +0000 - Fixed broken links in documentation
 2022-05-31 14:48:31 +0000 - Added support for OAuth authentication
 2022-05-31 19:54:58 +0000 - Refactored JavaScript code for better modularity
+2022-05-31 08:19:27 +0000 - Refactored error handling logic
