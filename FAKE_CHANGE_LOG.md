@@ -50,3 +50,4 @@
 2022-06-02 09:06:37 +0000 - Fixed typos in comments
 2022-06-03 10:45:53 +0000 - Fixed typos in comments
 2022-06-03 09:09:48 +0000 - Documented API endpoints
+2022-06-04 09:33:48 +0000 - Implemented RESTful API endpoints
