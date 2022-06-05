@@ -52,3 +52,4 @@
 2022-06-03 09:09:48 +0000 - Documented API endpoints
 2022-06-04 09:33:48 +0000 - Implemented RESTful API endpoints
 2022-06-04 14:17:56 +0000 - Updated dependencies to latest versions
+2022-06-05 14:44:46 +0000 - Refactored code to adhere to PEP 8 guidelines
