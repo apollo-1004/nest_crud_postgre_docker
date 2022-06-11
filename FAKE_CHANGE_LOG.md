@@ -54,3 +54,4 @@
 2022-06-04 14:17:56 +0000 - Updated dependencies to latest versions
 2022-06-05 14:44:46 +0000 - Refactored code to adhere to PEP 8 guidelines
 2022-06-11 10:30:11 +0000 - Fixed issue with file permissions
+2022-06-11 11:42:17 +0000 - Refactored error handling logic
