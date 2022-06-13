@@ -57,3 +57,4 @@
 2022-06-11 11:42:17 +0000 - Refactored error handling logic
 2022-06-11 09:17:51 +0000 - Added support for custom themes
 2022-06-11 10:15:04 +0000 - Added support for error reporting
+2022-06-13 12:56:41 +0000 - Resolved compatibility issues with Python 3.9
