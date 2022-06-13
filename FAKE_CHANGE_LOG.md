@@ -59,3 +59,4 @@
 2022-06-11 10:15:04 +0000 - Added support for error reporting
 2022-06-13 12:56:41 +0000 - Resolved compatibility issues with Python 3.9
 2022-06-13 14:22:03 +0000 - Fixed XSS vulnerability
+2022-06-13 12:30:38 +0000 - Implemented backup and restore functionality
