@@ -69,3 +69,4 @@
 2022-06-23 08:40:00 +0000 - Fixed issue with file downloads
 2022-06-25 14:42:02 +0000 - Added support for internationalization
 2022-06-25 11:11:38 +0000 - Fixed issue with infinite scroll
+2022-06-25 10:18:15 +0000 - Added support for file uploads
