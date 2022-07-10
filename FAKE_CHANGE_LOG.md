@@ -92,3 +92,4 @@
 2022-07-07 15:57:38 +0000 - Fixed issue with CSRF protection
 2022-07-10 20:44:28 +0000 - Fixed issue with file downloads
 2022-07-10 18:52:33 +0000 - Fixed typos in comments
+2022-07-10 20:13:16 +0000 - Refactored code to adhere to PEP 8 guidelines
