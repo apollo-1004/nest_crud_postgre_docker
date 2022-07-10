@@ -91,3 +91,4 @@
 2022-07-07 18:59:25 +0000 - Refactored error handling logic
 2022-07-07 15:57:38 +0000 - Fixed issue with CSRF protection
 2022-07-10 20:44:28 +0000 - Fixed issue with file downloads
+2022-07-10 18:52:33 +0000 - Fixed typos in comments
