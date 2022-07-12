@@ -94,3 +94,4 @@
 2022-07-10 18:52:33 +0000 - Fixed typos in comments
 2022-07-10 20:13:16 +0000 - Refactored code to adhere to PEP 8 guidelines
 2022-07-12 14:06:31 +0000 - Fixed typos in comments
+2022-07-12 16:43:35 +0000 - Fixed memory leak issue
